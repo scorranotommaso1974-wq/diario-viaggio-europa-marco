@@ -1,0 +1,40 @@
+@media print {
+  body {
+    background: #FFFFFF !important;
+    color: #111111 !important;
+    font-size: 13pt;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-page {
+    page-break-after: always;
+    padding: 12px 0;
+  }
+
+  .print-page:last-child {
+    page-break-after: auto;
+  }
+
+  .print-photo {
+    max-width: 100%;
+    max-height: 280px;
+    object-fit: contain;
+    border-radius: 10px;
+    border: 1px solid #CCCCCC;
+    margin: 8px 0;
+  }
+
+  .print-box {
+    border: 1px solid #CCCCCC;
+    border-radius: 10px;
+    padding: 12px 16px;
+    margin-bottom: 14px;
+  }
+}

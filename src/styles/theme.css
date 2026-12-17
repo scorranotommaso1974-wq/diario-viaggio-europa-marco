@@ -596,3 +596,123 @@ h3 {
 .print-only {
   display: none;
 }
+
+/* Bear Tutor (Freddy l'Orsetto) */
+.bear-card {
+  background: linear-gradient(135deg, #FFFBF2 0%, #F4F8FB 100%);
+  border: 2px solid #D9C4A9;
+  border-radius: var(--radius-lg);
+  padding: 14px 16px;
+  margin-bottom: 18px;
+  box-shadow: var(--shadow-card);
+}
+
+.bear-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.bear-avatar-wrap {
+  flex-shrink: 0;
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: #F6EAD9;
+  border: 2px solid #D9C4A9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bear-bubble {
+  flex: 1;
+  min-width: 0;
+}
+
+.bear-name-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.bear-name {
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: #6B4226;
+}
+
+.bear-close-btn {
+  background: transparent;
+  border: 1px solid #DCE4E8;
+  border-radius: 999px;
+  width: 30px;
+  height: 30px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.bear-text {
+  margin: 0;
+  font-size: 0.98rem;
+  color: var(--text-main);
+  line-height: 1.5;
+}
+
+.bear-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.bear-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 13px;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid #D9C4A9;
+  background: #FFFFFF;
+  color: #5A371C;
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  min-height: 40px;
+}
+
+.bear-chip:hover,
+.bear-chip.active {
+  background: #6B4226;
+  border-color: #6B4226;
+  color: #FFFFFF;
+}
+
+.bear-collapsed-wrap {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 14px;
+}
+
+.bear-fab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 16px 6px 8px;
+  border-radius: var(--radius-pill);
+  border: 2px solid #D9C4A9;
+  background: #FFFBF2;
+  color: #5A371C;
+  font-family: inherit;
+  font-size: 0.92rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: var(--shadow-card);
+}
+

@@ -16,6 +16,7 @@ import {
   savePhoto,
 } from './utils/storage';
 import { FamilyModal } from './components/FamilyModal';
+import { BearTutor } from './components/BearTutor';
 import { CoverSection, PrepSection } from './sections/CoverAndPrepSections';
 import {
   BremaItalianSection,
@@ -131,6 +132,8 @@ export function App() {
             ))}
           </nav>
         </header>
+
+        <BearTutor step={step} nome={state.nome} />
 
         <main>
           {step === 0 && <CoverSection {...commonProps} />}
